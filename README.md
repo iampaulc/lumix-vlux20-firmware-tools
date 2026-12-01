@@ -1,6 +1,6 @@
 # Panasonic Lumix DMC-VLUX20 - Full Firmware Reverse Engineering, Decompilation & Modding Toolkit
 
-Complete reverse engineering and full **Ghidra MN103S C decompilation (9,998 functions / 412,528 lines of C)** for the **Panasonic Lumix DMC-VLUX20** (v2.00, MN103S / AM33, uITRON RTOS), powered by our universal **[lumix-upd-toolkit](https://github.com/iampaulc/lumix-upd-toolkit)** (`lumix_fw_tool.mjs`).
+Complete reverse engineering and full **Ghidra MN103S C decompilation (9,998 functions / 412,528 lines of C)** for the **Panasonic Lumix DMC-VLUX20** (v2.00, MN103S / AM33, uITRON RTOS), powered by our universal **[open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)** (`lumix_fw_tool.mjs`).
 
 ## Highlights
 
@@ -18,7 +18,7 @@ Complete reverse engineering and full **Ghidra MN103S C decompilation (9,998 fun
 
 | Path | Description |
 | :--- | :--- |
-| `lumix_fw_tool.mjs` | Universal zero-dependency CLI ([lumix-upd-toolkit](https://github.com/iampaulc/lumix-upd-toolkit)) |
+| `lumix_fw_tool.mjs` | Universal zero-dependency CLI ([open-camera-firmware](https://github.com/iampaulc/open-camera-firmware)) |
 | `decompiled/vlux20_program_all.c` | Full Ghidra 12.2 C decompilation of `01_program.bin` (`@0x77880000`) |
 | `decompiled/functions_index.txt` | Address, size, and name index of all discovered functions |
 | `VL20_V20.bin` | Official v2.00 firmware image |
